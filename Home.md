@@ -54,3 +54,4 @@ POST /api/login: Inicia sesión en una cuenta de usuario existente.
 * npm install cors
 * npm install nodemon --save-devss
 * npm instalar dotenv
+* npm i dotenv
